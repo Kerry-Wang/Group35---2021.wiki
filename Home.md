@@ -22,7 +22,5 @@ This is our agile project, our group is (no. 35)
 ## Meeting reports
 [meeting reports](https://ufile.io/x7eh1mtl)
 
-## Gantt chart
-
-[Cantt  chart](https://ufile.io/s0p4c9lo)
+## Gantt chart[Gantt chart](https://we.tl/t-B03BqqZyud)
 
