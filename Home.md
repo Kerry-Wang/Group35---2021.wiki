@@ -22,5 +22,7 @@ This is our agile project, our group is (no. 35)
 ## Meeting reports
 [meeting reports](https://ufile.io/x7eh1mtl)
 
-## Gantt chart[Gantt chart](https://we.tl/t-B03BqqZyud)
+## Gantt chart
+
+[Gantt chart](https://github.com/vitanne/e-shopping/blob/main/Agile%20Gantt%20chart.xlsx)
 
