@@ -26,6 +26,7 @@ This is our agile project, our group is (no. 35)
 
 [Gantt chart](https://github.com/vitanne/e-shopping/blob/main/Agile%20Gantt%20chart.xlsx)
 
-##Risk register
+
+## Risk register
 
 
