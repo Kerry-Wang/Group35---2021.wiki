@@ -29,4 +29,6 @@ This is our agile project, our group is (no. 35)
 
 ## Risk register
 
+[risk register](https://github.com/Kerry-Wang/Group35---2021/blob/main/risk_register(1).docx)
+
 
