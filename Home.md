@@ -64,6 +64,8 @@ persona(2)
 |1.0 Planning | Team member meeting | 2 hours x 50$ | 100$
 
 # Meeting reports
+[Iteration(1)](https://github.com/vitanne/e-shopping/blob/main/Group%20Meeting%20Report%20iteration%201.docx)
+[Iteration(2)](https://github.com/vitanne/e-shopping/blob/main/Group%20Meeting%20Report%20iteration2.docx)
 
 
 # Gantt chart
