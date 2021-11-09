@@ -59,8 +59,9 @@ persona(3)
 ![1.png](https://i.loli.net/2021/09/26/oMxJSQnvu1Lrz5P.png)
 
 |QUOTATION|NAME|AGE|GENDER|LOCATION|OCCUPATION|JOB TITLE|HIGHEST LEVEL OF EDUCATION|ANNUAL INCOME|
-|--|--|--|--|--|--|--|--|
+|--|--|--|--|--|--|--|--|--|
 |To make great reputation of the web is my great goal. Every teammates like to work with me.|Donna Li|26|Female|New York,NY|Web Editor|Technical Editor|Master’s degree|800,000$|
+
 |GOALS|FRUSTRATION|CHALLENGES AND OBSTACLES|
 |--|--|--|
 |1. To grow a strong industry reputation 2. To make great promotion and optimization for the website 3. To build a special web|1. Data crashes 2. Poor communication|1. Lack of website promotion 2. Do not understand the basic law of news communication 3. Not sensitive to network technology|
