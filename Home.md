@@ -1,17 +1,17 @@
 Welcome to the Group35---2021 wiki!
 
-## Introduction
+# Introduction
 This is our agile project, our group is (no. 35)
 * Keying Mo
 * Zhehan Wang
 * Jingyi Gu
-## Stakeholder register
+# Stakeholder register
 [stakeholder register](https://github.com/vitanne/e-shopping/blob/main/stakeholder.pdf)
 
-## persona
+# persona
 persona(1）
 
-# John Davis
+## John Davis
 
 ![微信图片_20210926164733.png](https://i.loli.net/2021/09/26/WwqzRK7dil1VcpD.png)
 
@@ -32,7 +32,7 @@ Sources of information
 | _Web Interface Design_ | _Web Design Dev_ | ValioCan | Rui Gou | Creative Review | [http://www.52design.com](http://www.52design.com) |
 
 persona(2)
-# Rona
+## Rona
 
 ![2.png](https://i.loli.net/2021/09/26/r6HoEFAPlhiywsG.png)
 
@@ -56,21 +56,21 @@ persona(2)
 
 
 
-## Resource list
+# Resource list
 ![Resource need](https://i.loli.net/2021/09/28/HeFMQwIEVxX1bDd.png)
 |Deliverables| Resource name | Amount of resources | Cost |
 |--|--|--|--|
 | Task | Description |
 |1.0 Planning | Team member meeting | 2 hours x 50$ | 100$
 
-## Meeting reports
+# Meeting reports
 
 
-## Gantt chart
+# Gantt chart
 [Gantt chart](https://github.com/vitanne/e-shopping/blob/main/Agile%20Gantt%20chart.xlsx)
 
 
-## Risk register
+# Risk register
 
 [risk register](https://github.com/Kerry-Wang/Group35---2021/blob/main/risk_register(1).docx)
 
