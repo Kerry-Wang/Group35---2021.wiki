@@ -89,6 +89,7 @@ persona(3)
 [Iteration(2)](https://github.com/vitanne/e-shopping/blob/main/Group%20Meeting%20Report%20iteration2.docx)
 
 
+
 # Gantt chart
 [Gantt chart](https://github.com/vitanne/e-shopping/blob/main/Agile%20Gantt%20chart.xlsx)
 
