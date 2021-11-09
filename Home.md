@@ -8,6 +8,7 @@ This is our agile project, our group is (no. 35)
 ## Stakeholder register
 
 
+
 ## Resource list
 ![Resource need](https://i.loli.net/2021/09/28/HeFMQwIEVxX1bDd.png)
 |Deliverables| Resource name | Amount of resources | Cost |
