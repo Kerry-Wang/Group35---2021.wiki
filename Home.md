@@ -6,6 +6,7 @@ This is our agile project, our group is (no. 35)
 * Zhehan Wang
 * Jingyi Gu
 ## Stakeholder register
+[stakeholder register](https://github.com/vitanne/e-shopping/blob/main/stakeholder.pdf)
 
 
 
