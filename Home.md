@@ -57,7 +57,7 @@ persona(2)
 
 
 # Resource list
-![Resource need](https://i.loli.net/2021/09/28/HeFMQwIEVxX1bDd.png)
+![屏幕截图 2021-11-09 134059 新.png](https://i.loli.net/2021/11/09/6ZqyOteKnWx79Ai.png)
 |Deliverables| Resource name | Amount of resources | Cost |
 |--|--|--|--|
 | Task | Description |
