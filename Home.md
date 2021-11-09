@@ -67,6 +67,7 @@ persona(2)
 
 
 ## Gantt chart
+[Gantt chart](https://github.com/vitanne/e-shopping/blob/main/Agile%20Gantt%20chart.xlsx)
 
 
 ## Risk register
