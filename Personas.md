@@ -26,8 +26,8 @@ Sources of information
 
 ![2.png](https://i.loli.net/2021/09/26/r6HoEFAPlhiywsG.png)
 
-|QUOTATION|NAME|AGE|GENDER|LOCATION|OCCUPATION|JOB TITLEHIGHEST LEVEL OF EDUCATION|ANNUAL INCOME|
-|--|--|--|--|--|--|--|--|
+|QUOTATION|NAME|AGE|GENDER|LOCATION|OCCUPATION|JOB TITLE|HIGHEST LEVEL OF EDUCATION|ANNUAL INCOME|
+|--|--|--|--|--|--|--|--|--|
 |High quality and efficiency is my goal. It’s interesting to work with my colleagues.|Rona|27|female|New York,NY|e-commerce website operation manager|Operation manager|Postgraduate|$850,000|
 
 |GOALS|FRUSTRATIONS|CHALLENGES AND OBSTACLES|
