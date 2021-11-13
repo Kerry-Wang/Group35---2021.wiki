@@ -99,5 +99,7 @@ persona(3)
 # Risk register
 
 [risk register](https://github.com/Kerry-Wang/Group35---2021/blob/main/risk_register(1).docx)
-
+# User Acceptance Test
+[UAT](https://github.com/vitanne/e-shopping/blob/main/User%20Acceptance%20Tests(1).xlsx)
+![屏幕截图 2021-11-10 211017.png](https://i.loli.net/2021/11/10/gzYGCiNqn5pQ2fd.png)
 
