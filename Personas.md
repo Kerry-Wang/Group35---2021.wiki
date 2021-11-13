@@ -30,9 +30,9 @@ Sources of information
 |--|--|--|--|--|--|--|--|--|
 |High quality and efficiency is my goal. It’s interesting to work with my colleagues.|Rona|27|female|New York,NY|e-commerce website operation manager|Operation manager|Postgraduate|$850,000|
 
-|GOALS|FRUSTRATIONS|CHALLENGES AND OBSTACLES|
-|--|--|--|
-|1\. Improve the popularity of the company’s bran. 2. Cooperation with other industries. 3. Reasonable operation of everything.|1\. Data integration. 2. Slow download time. 3. Technical failure.|1\. Unable to get real feedback from customers. 2. Field testing is not allowed.
+|GOALS|FRUSTRATIONS|CHALLENGES AND OBSTACLES|REQUIREMENTS|
+|--|--|--|--|
+|1\. Improve the popularity of the company’s bran. 2. Cooperation with other industries. 3. Reasonable operation of everything.|1\. Data integration. 2. Slow download time. 3. Technical failure.|1\. Unable to get real feedback from customers. 2. Field testing is not allowed.|Each project should be completed in time. It is necessary to hold many meetings during the project, communicate with various departments, update information, reasonably allocate personnel and improve operation efficiency.
 
 **MOTIVATIONS**  
 ![3.png](https://i.loli.net/2021/09/26/JWb3PyfIGaUQk7o.png)
