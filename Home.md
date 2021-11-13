@@ -20,9 +20,9 @@ persona(1）
 | Push to limit | John Davis | 26 | male | London | website designer| designer | master | 80 thousands dollars |
 
 
-| Goals | Frustrations | Challenge and obstacles |
-| ----- | ------------ | ----------------------- |
-| 1\. To design content. 2. To design the website page. 3. To optimize the website. | 1\. No new ideas. 2.The website is not recognized by the market and users. 3. Objectives and positioning are not clear enough. | 1\. No enough money for website design. 2.Not enough breadth of experience and knowledge at design time. 3. The effect of the website is not good. |
+| Goals | Frustrations | Challenge and obstacles | Requirements |
+| ----- | ------------ | ----------------------- | ------------ |
+| 1\. To design content. 2. To design the website page. 3. To optimize the website. | 1\. No new ideas. 2.The website is not recognized by the market and users. 3. Objectives and positioning are not clear enough. | 1\. No enough money for website design. 2.Not enough breadth of experience and knowledge at design time. 3. The effect of the website is not good. | Need to design, complete and verify the feasibility and usefulness of the site in a timely manner. It requires advanced design and innovation. |
 
 ![微信图片_20210926163153.png](https://i.loli.net/2021/09/26/CKUeXasMwxSHghj.png)  
 Sources of information
